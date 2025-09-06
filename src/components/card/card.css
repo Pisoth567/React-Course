@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+article{
+    margin: 50px auto;
+    width: 350px;
+    border-radius: 18px;
+    padding: 10px;
+    background-color: gray;
+}
+img{
+    width: 100%;
+    height: 250px;
+    border-radius: 14px;
+    object-fit: cover;
+    border: 1px solid silver;
+}
+h3{
+    text-align: start;
+    font-size: 23px;
+    margin-top: 10px;
+    color: white;
+}
+
+p{
+    font-size: 16px;
+    text-align: center;
+    color: ;
+}
+
+span{
+    font-size: 28px;
+    font-weight: 700;
+    color: gold;
+    display: block;
+    text-align: end;
+}

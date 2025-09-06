@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    margin: 100px auto; 
+    width: 300px;
+    padding: 20px;
+    border-radius: 14px;
+    background-color: gray;
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+    color: white;
+    font-weight: 600;
+}
+
+.btn{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.btn > button{
+    padding: 10px 30px;
+    border: none;
+    margin: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 10px 0;
+}
+
+.btn > button:first-child{
+    background-color: rgb(33, 248, 0);
+}
+
+.btn > button:last-child{
+    background-color: red;
+}

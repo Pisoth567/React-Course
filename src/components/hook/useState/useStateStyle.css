@@ -1,0 +1,29 @@
+h1 {
+  color: black;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.container > .value {
+  color: black;
+  font-size: 30px;
+  text-align: center;
+}
+
+input {
+  margin: 0 auto;
+  border-radius: 8px;
+  border: 1px solid silver;
+  padding: 8px;
+  width: 300px;
+  outline: none;
+}
+
+button{
+    margin: 10px auto;
+    padding: 10px 3px;
+    width: 100px;
+}
